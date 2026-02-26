@@ -170,3 +170,12 @@ Plugin to render Mermaid code as visual diagrams directly inside Confluence page
 <div class="flex items-center justify-center h-60 text-2xl text-gray-400 border-2 border-dashed border-gray-300 rounded-xl mt-8">
   → Embed Mermaid Diagram in Confluence
 </div>
+
+---
+layout: center
+---
+
+# Sources
+
+### Mermaid => https://mermaid.ai/open-source/intro/
+### Slidev  => https://sli.dev/guide/
